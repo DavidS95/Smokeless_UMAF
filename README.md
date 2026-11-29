@@ -1,8 +1,7 @@
 # Bios Flasher? Where We’re Going, We Don’t Need Bios Flasher?
 
 ## What this can do
-With this tool you can access and modify AMD PBS/AMD CBS Menu and possibly AMD Overclocking without flashing, and by just booting from a USB drive
-
+With this tool you can access and modify hidden bios settings on most amd laptops, handhelds including the steamdeck, oem Pre-built PCs with stripped bios menus and to a lesser degree intel devices. In particular the AMD PBS/AMD CBS Menu and possibly AMD Overclocking sub menu without flashing, and by just booting from a USB drive
 
 ## Disclaimer
 
@@ -54,25 +53,13 @@ On AMI Bios, in addition to AMD PBS and CBS will be shown also "Setup", this is 
 
 * UMA buffer size - works on all apus allows for different "Vram" amounts
 
-* FCLK Control - Works for Renior H and might work for steam deck, CZN apus, and Rembrant apus.
+* FCLK Control - Works for Renior 'H' and might work for steam deck, CZN apus, and Rembrant apus.
 
-* AMD Overclocking menu - Most settings that are in here should work if the menu appears for you
+* AMD Overclocking menu - Most settings that are in here should work if the menu appears for you.
 
 To have the best chance of talking to me or the creator of this tool this is the server to join [Isle of Zen](https://discord.gg/isle-of-zen-772105072720871435)
 
 Reporting issues and asking about behavoir is best done there in #help-n-support
-
-## Donate
-
-If you want to donate/support please consider supportorting on:
-
-[Patreon](https://www.patreon.com/SmokelessCPU)
-
-BitCoin: bc1qv09hxpge9tv6zl74778un0x7t7fjlql8h3842r
-
-ETH : 0xE0EaeA32a24c1559E17ba374FD004823B1fbB15B
-
-note this goes to the original creator of this tool not me
 
 # Anything that you feel should be included above let me know.
 
